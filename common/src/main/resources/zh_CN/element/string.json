@@ -2000,7 +2000,21 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"分享上限为 %d 张，请调整后再试",
+            "value":"分享上限为 100 张，请调整后再试",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"number_of_shared_exceeds_the_limit_size",
+            "value":"超过分享文件大小上限，请重新选择",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"share_failed",
+            "value":"分享失败！",
             "attr":{
                 "priority":"translate"
             }

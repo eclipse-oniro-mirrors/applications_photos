@@ -60,6 +60,7 @@ import lazy {
   RecoverActionRegister
 } from '@ohos/common/src/main/ets/default/view/actionbar/RecoverAction';
 import lazy { PrintActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/PrintAction';
+import lazy { ShareActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/ShareAction';
 import lazy {
   ActionButtonProp,
   immersiveActionBuilder,
@@ -445,6 +446,8 @@ export class GridAppBarManager implements AppBarManager {
     new MoveActionRegister().register(params);
     // 打印
     new PrintActionRegister().register(params);
+    // 分享
+    new ShareActionRegister().register(params);
     // 删除
     new DeleteActionRegister().register(params);
 
@@ -612,6 +615,7 @@ export class GridAppBarManager implements AppBarManager {
     this.setActionEnabled(CREATION, selectedCount > 0);
     this.setActionEnabled(Action.MOVE, selectedCount > 0);
     this.setActionEnabled(Action.PRINT, selectedCount > 0);
+    this.setActionEnabled(Action.SHARE, selectedCount > 0);
     this.setActionEnabled(Action.DELETE, selectedCount > 0);
     let gifPhotoChecker: boolean = this.selectedParseResult.get<boolean>(GIFPhotoChecker.KEY_IS_GIF_PHOTO);
     let mediaType: SelectMediaType =

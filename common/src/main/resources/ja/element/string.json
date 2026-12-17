@@ -4181,7 +4181,7 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"一度に最大%d個のアイテムまで共有できます。",
+            "value":"一度に最大100個のアイテムまで共有できます。",
             "attr":{
                 "priority":"translate"
             }

@@ -4146,7 +4146,7 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"Se pueden compartir %d elementos como máximo a la vez.",
+            "value":"Se pueden compartir 100 elementos como máximo a la vez.",
             "attr":{
                 "priority":"translate"
             }

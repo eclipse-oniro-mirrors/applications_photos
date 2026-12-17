@@ -1332,7 +1332,7 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"分享上限為 %d 張。請先調整，然後再試",
+            "value":"分享上限為 100 張。請先調整，然後再試",
             "attr":{
                 "priority":"translate"
             }

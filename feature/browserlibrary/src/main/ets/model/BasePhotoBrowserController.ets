@@ -64,6 +64,7 @@ import lazy { NetworkConnectionAccess } from '@ohos/privacy/src/main/ets/access/
 import lazy { SelfObject } from '@ohos/common/src/main/ets/default/model/common/DataTypes';
 import lazy { TraceControllerUtils } from '@ohos/common/src/main/ets/default/utils/TraceControllerUtils';
 import lazy { UiUtil } from '@ohos/common/src/main/ets/default/utils/UiUtil';
+import lazy { ShareUtil } from '@ohos/common/src/main/ets/default/utils/ShareUtil';
 import lazy { PhotoAsset, UserFileManagerAccess } from '@ohos/common/src/main/ets/default/access/UserFileManagerAccess';
 import lazy { WindowUtil } from '@ohos/common/src/main/ets/default/utils/WindowUtil';
 import lazy { Environment, PhotoConfig } from '@ohos/common/src/main/ets/default/config/PhotoConfig';
@@ -1548,6 +1549,11 @@ export class BasePhotoBrowserController implements BrowserControlInterface {
       case Action.PRINT.actionID:
         this.handlePrint(currentPhoto, action);
         return;
+      case Action.SHARE.actionID:
+        if (currentPhoto) {
+          ShareUtil.share([currentPhoto]);
+        }
+        return;
       default:
         this.handleOtherCase(currentPhoto, action);
         return;
@@ -2574,6 +2580,7 @@ export class BasePhotoBrowserController implements BrowserControlInterface {
       case BrowserCaller.SEARCH_GRID_PAGE:
       case BrowserCaller.PORTRAIT_PHOTO_GRID_PAGE:
       case BrowserCaller.SEARCH_SLOT_ITEM_PAGE:
+        list.push(Action.SHARE);
         list.push(currentPhoto.isFavor ? Action.FAVORITE : Action.NOT_FAVORITE);
         if (Global.getBoolean('autoPlayEnable') ? isVideo : this.isShowVideo) {
           list.push(this.isVideoPlaying ? Action.VIDEO_PAUSE : Action.VIDEO_PLAY,
@@ -2644,6 +2651,7 @@ export class BasePhotoBrowserController implements BrowserControlInterface {
         finalMenuList.push(Action.MORE)
         break;
       default:
+        list.push(Action.SHARE);
         list.push(currentPhoto.isFavor ? Action.FAVORITE : Action.NOT_FAVORITE);
         if (Global.getBoolean('autoPlayEnable') ? isVideo : this.isShowVideo) {
           list.push(this.isVideoPlaying ? Action.VIDEO_PAUSE : Action.VIDEO_PLAY,

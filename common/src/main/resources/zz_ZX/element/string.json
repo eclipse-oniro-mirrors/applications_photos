@@ -761,6 +761,14 @@
             "value":"[TS_813907]_A maximum of %d items can be shared at a time."
         },
         {
+            "name":"number_of_shared_exceeds_the_limit_size",
+            "value":"[TS_813908]_The size of images to be shared exceeds the upper limit."
+        },
+        {
+            "name":"share_failed",
+            "value":"[TS_813909]_Failed to share."
+        },
+        {
             "name":"download_progress_done",
             "value":"[TS_783988]_Items saved."
         },

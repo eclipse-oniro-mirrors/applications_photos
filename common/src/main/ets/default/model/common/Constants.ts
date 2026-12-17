@@ -580,7 +580,7 @@ export class Constants {
   public static readonly SAVED_TO_PUZZLE_ALBUM_TOAST_TIME: number = 1000;
 
   // Default maximum number of share count
-  public static readonly DEFAULT_MAX_SHARE_COUNT: number = 25000;
+  public static readonly DEFAULT_MAX_SHARE_COUNT: number = 100;
   // Default maximum number of external selection pages
   public static readonly DEFAULT_MAX_THIRD_SELECT_COUNT: number = 50;
   // maximum number limit of external selection pages

@@ -197,6 +197,8 @@ const COMPONENT_KEY_MATERIAL_SELECT: string = 'MaterialSelect';
 const COMPONENT_KEY_GOTO_PHOTOS: string = 'GotoPhotos';
 const COMPONENT_KEY_EDIT: string = 'Edit';
 const COMPONENT_KEY_EDIT_INVALID: string = 'Edit';
+const COMPONENT_KEY_SHARE: string = 'Share';
+const COMPONENT_KEY_SHARE_INVALID: string = 'Share';
 const COMPONENT_KEY_MORE: string = 'More';
 const COMPONENT_KEY_MORE_INVALID: string = 'More';
 const COMPONENT_KEY_TIMELINE_ACTION_MORE: string = 'TimelineActionMore';
@@ -757,6 +759,20 @@ export class Action {
     textRes: $r('app.string.action_edit'),
     fillColor: $r('sys.color.icon_primary'),
     componentKey: COMPONENT_KEY_EDIT_INVALID,
+    isInvalid: true,
+  });
+  public static readonly SHARE = new Action({
+    id: ActionID.SHARE,
+    iconRes: Action.SHARE_ICON,
+    textRes: $r('app.string.action_share'),
+    componentKey: COMPONENT_KEY_SHARE,
+  });
+  public static readonly SHARE_INVALID = new Action({
+    id: ActionID.SHARE_INVALID,
+    iconRes: Action.SHARE_ICON,
+    textRes: $r('app.string.action_share'),
+    fillColor: $r('sys.color.icon_primary'),
+    componentKey: COMPONENT_KEY_SHARE_INVALID,
     isInvalid: true,
   });
   public static readonly MORE = new Action({
