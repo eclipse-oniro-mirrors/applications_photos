@@ -4188,7 +4188,7 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"Максимум %d элементов можно отправить единовременно.",
+            "value":"Максимум 100 элементов можно отправить единовременно.",
             "attr":{
                 "priority":"translate"
             }

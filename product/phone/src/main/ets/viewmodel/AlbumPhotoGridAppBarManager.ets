@@ -46,6 +46,7 @@ import lazy {
 import lazy { LeftBackActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/LeftBackAction';
 import lazy { SortActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/SortAction';
 import lazy { DeleteAlbumActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/DeleteAlbumAction';
+import lazy { ShareActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/ShareAction';
 import lazy { RenameAlbumActionRegister } from '@ohos/common/src/main/ets/default/view/actionbar/RenameAlbumAction';
 import lazy {
   FilterActionRegister,
@@ -405,6 +406,9 @@ export class AlbumPhotoGridAppBarManager extends GridAppBarManager {
     if (this.albumInfo?.subType !== Number(photoAccessHelper.AlbumSubtype.TRASH)) {
       new MoveActionRegister().register(params);
     }
+
+    // 分享
+    new ShareActionRegister().register(params);
 
     // 删除
     new DeleteActionRegister().register(params);

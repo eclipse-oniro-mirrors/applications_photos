@@ -2217,7 +2217,21 @@
         },
         {
             "name":"number_of_shared_exceeds_the_limit_tips",
-            "value":"A maximum of %d items can be shared at a time.",
+            "value":"A maximum of 100 items can be shared at a time.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"number_of_shared_exceeds_the_limit_size",
+            "value":"The size of images to be shared exceeds the upper limit.",
+            "attr":{
+                "priority":"translate"
+            }
+        },
+        {
+            "name":"share_failed",
+            "value":"Failed to share.",
             "attr":{
                 "priority":"translate"
             }
